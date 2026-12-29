@@ -5,7 +5,7 @@
 *Sol Plaatje University, Kimberley, South Africa*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ofentse-batlang-1a8330277)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=react)]((https://ofentsebatlang.netlify.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=react)](https://ofentsebatlang.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-red?style=for-the-badge&logo=gmail)](mailto:ofentsebatlang@gmail.com)
 
 ---
